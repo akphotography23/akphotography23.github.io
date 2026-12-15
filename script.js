@@ -1,4 +1,4 @@
-// AKS CANON PHOTOGRAPHY — shared behaviour
+// AK'S PHOTOGRAPHY — shared behaviour
 
 document.addEventListener('DOMContentLoaded', () => {
   /* Header background on scroll */
